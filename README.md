@@ -51,6 +51,3 @@ clang -g sort.c -o sort
 
 程序会自动生成随机数组，对每个算法排序并计时，最后按耗时排序输出结果。
 
-## VS Code 调试配置
-
-项目已配置好 clang + lldb 调试，可直接在 VS Code 中编译调试。
