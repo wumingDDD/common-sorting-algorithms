@@ -50,7 +50,3 @@ clang -g sort.c -o sort
 ## 输出说明
 
 程序会自动生成随机数组，对每个算法排序并计时，最后按耗时排序输出结果。
-
-## VS Code 调试配置
-
-项目已包含 `.vscode/launch.json` 和 `.vscode/tasks.json`，可直接在 VS Code 中调试。
