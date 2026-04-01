@@ -1,0 +1,27 @@
+# 编译生成的可执行文件
+*.out
+*.app
+*.exe
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+
+# VS Code 配置（如果你不想提交配置）
+.vscode/
+
+# 二进制数据文件
+*.bin
+*.dat
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+
+# 调试输出文件
+*.dSYM/
